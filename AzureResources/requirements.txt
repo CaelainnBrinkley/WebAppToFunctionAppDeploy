@@ -1,0 +1,8 @@
+azure-identity
+azure-storage-blob
+requests
+PyMuPDF
+beautifulsoup4
+lxml
+httpx
+responses
